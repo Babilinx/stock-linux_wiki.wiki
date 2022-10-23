@@ -42,6 +42,8 @@ _We are not responsable for enything that can appears pending the installation (
 
 We started to developp an install script. It is still in pre-alpha state, so don't use it. But if you wanna test it, and send us your return, we will be delighted.
 
+***
+
 ## Setting up the disk
 
 To install a Linux distro, you need to partition your disk with at least one partition to store the system. I recommend to use a large partition because Stock Linux is source based and the compilation of some packages can sometimes take more than 15 GB !
