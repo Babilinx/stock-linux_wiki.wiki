@@ -1,2 +1,7 @@
 * [Home](https://github.com/Babilinx/stock-linux_wiki/wiki)
 * [Installation Guide](https://github.com/Babilinx/stock-linux_wiki/wiki/Install-guide)
+  * [Requirements](https://github.com/Babilinx/stock-linux_wiki/wiki/Install-guide#requirements)
+  * [Setting up the disk](https://github.com/Babilinx/stock-linux_wiki/wiki/Install-guide#setting-up-the-disk)
+  * [Get the temporary system archive](https://github.com/Babilinx/stock-linux_wiki/wiki/Install-guide#get-the-temporary-system-archive)
+  * [Installing the system](https://github.com/Babilinx/stock-linux_wiki/wiki/Install-guide#install-the-system)
+  * [Configuring the system](https://github.com/Babilinx/stock-linux_wiki/wiki/Install-guide#configure-your-system)
