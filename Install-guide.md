@@ -128,7 +128,7 @@ exit()
 
 It's install time ! Simply sync the Stock Linux repos and install the entire system !
 ```
-squirrel sync && squirrel install squirrel --quiet && bash install.sh
+squirrel sync && squirrel get squirrel --quiet && bash install.sh
 ```
 
 **Congratulations ! You've successfully installed Stock Linux ! All you need to do is to configure the distro to boot correctly now.**
@@ -141,7 +141,7 @@ Stock Linux is almost ready to boot. All you have to do is to compile the kernel
 
 To compile your kernel, just run this command:
 ```
-squirrel install linux
+squirrel get linux
 ```
 
 Now it's time to create the needed /etc files:
@@ -149,7 +149,7 @@ Now it's time to create the needed /etc files:
 * Install tzdata:
 
 ```
-squirrel install tzdata
+squirrel get tzdata
 ```
 
 * Make a symlink from /usr/share/zoneinfo/XXXXX/City to /etc/localtime after installing tzdata using this command:
@@ -235,12 +235,12 @@ echo "export $(dbus-launch)" >> /etc/profile
 
 * Get a dhcp client:
 ```
-squirrel install dhcpcd
+squirrel get dhcpcd
 ```
 
 * Eventually get a wpa client:
 ```
-squirrel install wpasupplicant
+squirrel get wpasupplicant
 ```
 
 * Create the /etc/fstab file by following a good guide ^^
@@ -251,7 +251,7 @@ squirrel install wpasupplicant
 
 * Install the GRUB package:
 ```
-squirrel install grub-efi
+squirrel get grub-efi
 ```
 
 * Execute this command to install GRUB:
@@ -261,7 +261,7 @@ grub-install --target=x86_64-efi --efi-directory=/mnt
 
 * You can generate an initramfs:
 ```
-squirrel install dracut && dracut --kver=5.19.0
+squirrel get dracut && dracut --kver=5.19.0
 ```
 
 * Generate the grub.cfg file:
