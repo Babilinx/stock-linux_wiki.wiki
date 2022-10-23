@@ -217,7 +217,7 @@ EOF
 
 * Configure your hostname:
 ```
-hostnamectl hostname <hostname>
+hostnamectl hostname [HOSTNAME]
 ```
 
 * Configure the shells:
@@ -272,6 +272,12 @@ grub-mkconfig -o /boot/grub/grub.cfg
 * Clean the distro by removing a static library:
 ```
 rm /usr/lib/libbfd.a && rm /usr/lib/libbfd.la
+```
+
+* Create your user
+```
+useradd -m -G users,wheel,audio,video -s /bin/bash [USERNAME]
+passwd [USERNAME]
 ```
 
 **And that's it ! YOU CAN BOOT ON Stock Linux NOW !** 🥳
