@@ -1,5 +1,3 @@
-# Installation guide
-
 **Watch this steps carefully ! Dragons ahead !**
 
 _We are not responsable for enything that can appears pending the installation (data loss, break computer, burning house, WWIII, etc)_
