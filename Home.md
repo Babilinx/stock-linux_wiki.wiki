@@ -22,4 +22,4 @@ If you want to customize your packages, just learn to compile. If you want to ha
 
 ### How to install this awesome distro ?
 
-You can follow [this](https://github.com) guid.
+You can follow [this](https://github.com/Babilinx/stock-linux_wiki/wiki/Install-guide) guid.
