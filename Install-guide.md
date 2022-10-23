@@ -81,7 +81,7 @@ tar -xpf lfs-temp-tools-r11.1-154-systemd+.tar.xz && rm lfs-temp-tools-r11.1-154
 
 ***
 
-## Install the system
+## Installing the system
 
 It's time to compile guys ! It can take a while, so grab a coffe and do some sport !
 
@@ -135,7 +135,7 @@ squirrel sync && squirrel install squirrel --quiet && bash install.sh
 
 ***
 
-## Configure your system
+## Configuring your system
 
 Stock Linux is almost ready to boot. All you have to do is to compile the kernel, create the /etc files and configure GRUB.
 
