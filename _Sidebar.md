@@ -5,3 +5,5 @@
   * [Get the temporary system archive](https://github.com/Babilinx/stock-linux_wiki/wiki/Install-guide#get-the-temporary-system-archive)
   * [Installing the system](https://github.com/Babilinx/stock-linux_wiki/wiki/Install-guide#install-the-system)
   * [Configuring the system](https://github.com/Babilinx/stock-linux_wiki/wiki/Install-guide#configure-your-system)
+* [Tools Guide](https://github.com/Babilinx/stock-linux_wiki/wiki/Tools-Guide)
+  * [Squirrel](https://github.com/Babilinx/stock-linux_wiki/wiki/Tools-Guide#squirrel)
